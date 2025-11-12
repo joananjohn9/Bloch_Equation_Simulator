@@ -1,0 +1,27 @@
+#Ignore all result folders
+Simulation_results_Dephasing_time_10fs_n_k_1000_Square_Pulse_Dt_DC_50.0fs*/
+Simulation_results_*/
+results*/
+output*/
+plots*/ 
+
+
+#Ignore commor data and image files
+*.dat
+*.bin
+*.csv
+*.png
+*.pdf 
+
+#Ignore temporary file
+*.log
+*.tmp
+*.bak
+
+# Ignore Python and build artifacts
+__pycache__/
+*.pyc
+build/
+dist/
+
+
